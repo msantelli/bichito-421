@@ -1,0 +1,22 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+build/
+dist/
+
+# LLM config files
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+
+# Internal planning / scratch
+obsidian-agent-plan.md
+
+# IDE / editor
+.idea/
+.vscode/
+
+# Local-only configs (env vars, machine-specific overrides)
+.env
+*.local.*
