@@ -2,7 +2,7 @@
 
 *[Read in English](README.en.md)*
 
-> Repo compañero de **«¿Es posible la privacidad con los LLMs?»** en [421.news](https://421.news) *(link directo a la nota: pendiente)*.
+> Repo compañero de **«Modelos de lenguaje locales»** en [421.news](www.421.news/modelos-de-lenguaje-locales/).
 >
 > *«Si incluso mi placa de video sirve para hacer algo, seguro muchos de ustedes también pueden.»*
 
